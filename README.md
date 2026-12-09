@@ -45,7 +45,7 @@ I'm less interested in wealth as an end in itself than in the rules that govern 
 
 ## 📍 Now · October 2026
 
-- 🐝 **Bee-My-Honey v0.4.5:** An economic simulation with loans, transaction history, a quest board, staffing dispatch, and pool cash-out. Next: exchange and supply-chain systems.
+- 🐝 **Bee-My-Honey <!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->:** An economic simulation with loans, transaction history, a quest board, staffing dispatch, and pool cash-out. Next: exchange and supply-chain systems.
 - 🗺️ **Hataraki Map:** Building a labor-economics dashboard for Chiba Prefecture using official statistics, explicit source-reliability labels, and an occupation taxonomy that distinguishes license-restricted work from unlicensed work.
 - 🔌 **Second-Class Electrician:** Studying for Japan's written examination, with a longer-term interest in off-grid and distributed energy systems.
 - 📖 **Sister and Bread:** Writing [a long-form science-fiction novel](https://kakuyomu.jp/works/16817330665203576038) planned for 120 episodes and approximately 175,000 Japanese characters.
@@ -59,7 +59,7 @@ I'm less interested in wealth as an end in itself than in the rules that govern 
 
 | Project | What it explores | Status |
 | :--- | :--- | :---: |
-| **[🐝 Bee-My-Honey](https://github.com/Melnus/Bee-My-Honey)** | An anarcho-market economy simulator exploring stocks, foreign exchange, futures, banking, mail-order commerce, labor markets (HRMHRM), loans, quests, and staffing dispatch. Includes identity-based corporate templates, an accounting layer, and a cold wallet that turns keys into story-form passphrases. Public welfare is being designed as a major sink for circulating money. Japanese and English UI. | **v0.4.5** |
+| **[🐝 Bee-My-Honey](https://github.com/Melnus/Bee-My-Honey)** | An anarcho-market economy simulator exploring stocks, foreign exchange, futures, banking, mail-order commerce, labor markets (HRMHRM), loans, quests, and staffing dispatch. Includes identity-based corporate templates, an accounting layer, and a cold wallet that turns keys into story-form passphrases. Public welfare is being designed as a major sink for circulating money. Japanese and English UI. | **<!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->** |
 | **[⛵ Bell-Boats](https://github.com/Melnus/Bell-Boats)** | Base registration and transportation using bell-based identity anchors. | **Released** |
 
 ### 🏛️ Civic technology · Labor and public data
