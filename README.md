@@ -43,17 +43,24 @@ I'm less interested in wealth as an end in itself than in the rules that govern 
 
 ---
 
-## 📍 Now · October 2026
+## 📍 Now · December 2026
 
-- 🐝 **Bee-My-Honey <!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->:** An economic simulation with loans, transaction history, a quest board, staffing dispatch, and pool cash-out. Next: exchange and supply-chain systems.
-- 🗺️ **Hataraki Map:** Building a labor-economics dashboard for Chiba Prefecture using official statistics, explicit source-reliability labels, and an occupation taxonomy that distinguishes license-restricted work from unlicensed work.
-- 🔌 **Second-Class Electrician:** Studying for Japan's written examination, with a longer-term interest in off-grid and distributed energy systems.
-- 📖 **Sister and Bread:** Writing [a long-form science-fiction novel](https://kakuyomu.jp/works/16817330665203576038) planned for 120 episodes and approximately 175,000 Japanese characters.
+- 🏛️ **Japan Municipal Settlement Harvest:** Building a nationwide database of Japanese municipal settlement accounts — all 1,741 municipalities. Layer 1: settlement cards FY2020–FY2024, fully cross-checked. Layer 1.5: the underlying Local Public Finance Survey microdata, FY2020–FY2025, published in Parquet. A contractor-recipient audit layer is in progress.
+- 🐝 **Bee-My-Honey <!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->:** An economic simulation add-on for Minecraft Bedrock. Refactoring toward 0.8.x resumes in the new year.
+- 🎲 **The Begger of Stable:** A lineage browser game spanning AD 1–2000 — cultures, language packs, a technology tree, and nation-level independence routes. v0.5.0.
+- 📖 **Sister and Bread:** Writing a long-form science-fiction novel (prologue + 120 episodes drafted), with a self-running planning-department repository that decomposes the draft into canon, characters, and foreshadowing ledgers.
 - 🌐 **Localization:** Contributing Japanese translations as KOKUTEN on [Weblate](https://weblate.simcompanies.com/stats/), including Sim Companies. Ranked #1 in translation activity across projects.
 
 ---
 
 ## 🚀 Projects
+
+### 🏛️ Civic technology · Public data
+
+| Project | What it does | Status |
+| :--- | :--- | :---: |
+| **[Japan Municipal Settlement Harvest](https://github.com/Melnus/japan-municipal-settlement-harvest)** | Collects, normalizes, and verifies municipal settlement data for all 1,741 Japanese municipalities, tracing public money from the state to its endpoints. Data CC BY 4.0, code MIT. | **Public dataset** |
+| **Hataraki Map** | A labor-economics dashboard for Chiba Prefecture. Uses MapLibre GL JS, manifest-driven JSON, official statistics with source-reliability labels, and an occupation taxonomy distinguishing license-restricted from unlicensed work. | **In progress** |
 
 ### 🎮 Institutional sandbox · Minecraft Bedrock add-ons
 
@@ -62,22 +69,11 @@ I'm less interested in wealth as an end in itself than in the rules that govern 
 | **[🐝 Bee-My-Honey](https://github.com/Melnus/Bee-My-Honey)** | An anarcho-market economy simulator exploring stocks, foreign exchange, futures, banking, mail-order commerce, labor markets (HRMHRM), loans, quests, and staffing dispatch. Includes identity-based corporate templates, an accounting layer, and a cold wallet that turns keys into story-form passphrases. Public welfare is being designed as a major sink for circulating money. Japanese and English UI. | **<!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->** |
 | **[⛵ Bell-Boats](https://github.com/Melnus/Bell-Boats)** | Base registration and transportation using bell-based identity anchors. | **Released** |
 
-### 🏛️ Civic technology · Labor and public data
+### 🎲 Games
 
-| Project | What it does | Status |
+| Project | What it is | Status |
 | :--- | :--- | :---: |
-| **Hataraki Map** | A labor-economics dashboard for Chiba Prefecture. Uses MapLibre GL JS, manifest-driven JSON, official statistics with source-reliability labels, and an occupation taxonomy distinguishing license-restricted from unlicensed work. | **In progress** |
-| **[Open-Civic-Data-Harvester](https://github.com/SBCM-Alliance/Open-Civic-Data-Harvester)** | Extracts structured data from municipal settlement and infrastructure documents to support public-sector analysis. | **GitHub** |
-| **[Yorbee](https://github.com/SBCM-Alliance/Yorbee)** | Explores skill matching by decomposing jobs into tasks and skills rather than treating job titles as indivisible units. | **GitHub** |
-| **[Political Party Matching Style Simulator](https://github.com/SBCM-Alliance/Political-party-matching-style-simulator)** | Models the 2026 House of Representatives election pledges as parameters to explore trade-offs involving take-home pay, inflation, and administrative distortion. | **Live** |
-| **[Central Bank Simulator](https://github.com/SBCM-Alliance/Central-Bank-Simulator)** | Visualizes how interest-rate changes can affect households and market expectations. | **Live** |
-
-### 🔋 Off-grid systems · AI companions
-
-| Project | What it does | Status |
-| :--- | :--- | :---: |
-| **[SONA-OS](https://github.com/SBCM-Alliance/SONA-OS)** | System design for an off-grid home managed by an AI character, Sona. | **GitHub** |
-| **[🔋 Hungry Sona](https://sbcm-alliance.github.io/sona-battery-link/)** | An interface experiment that maps a phone's battery level to an AI character's hunger, turning charging into a form of feeding. | **Live** |
+| **[The Begger of Stable](https://github.com/Melnus/the-begger-of-stable)** | A browser game about raising a lineage from AD 1 to 2000: 19 language packs, a technology tree, district expansion, and independence routes. Playable via GitHub Pages. | **v0.5.0** |
 
 ---
 
