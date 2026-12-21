@@ -1,6 +1,6 @@
 # Melnus
 
-<img src="image/nekochan.png" width="100%" alt="Header" title="Melnus">
+<img src="assets/japan-map.jpg" width="100%" alt="Japan — municipal settlement coverage map" title="全国市町村・決算ハーベスト">
 
 <div align="center">
 
@@ -15,107 +15,87 @@
 
 </div>
 
-## Contact
+---
 
-👉 [Open a discussion or contact me here](https://github.com/SBCM-Alliance/core-theory/issues/1)
+## 🏛️ Main project — 全国市町村・決算ハーベスト
+
+### Japan Municipal Settlement Harvest
+
+> **じぶんの目で、選ぼう。**
+> *See your town's settlement with your own eyes — and choose.*
+
+A nationwide database of Japanese municipal settlement accounts: what each
+town's tax money was actually spent on, collected from the published records
+at the endpoints, verified by arithmetic, and released with full provenance.
+
+| | |
+| :--- | :--- |
+| **1,741 municipalities × 5 years** | Layer 1 (totals): **8,705 records**, FY2020–FY2024, nationwide |
+| **173 bodies at detail level** | Layer 2 （款・項・目・節）: about **36.15%** of national municipal expenditure (as of 2026-12-16) |
+| **8,699 / 2 / 4** | Cross-checks passed / failed / unverified — mismatches are published, not corrected away |
+
+Data **CC BY 4.0** · Code **MIT**
+
+**[Website](https://melnus.github.io/japan-municipal-settlement-harvest/)** ·
+[GitHub](https://github.com/Melnus/japan-municipal-settlement-harvest) ·
+[Hugging Face](https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest) ·
+[Zenodo DOI 10.5281/zenodo.25269648](https://doi.org/10.5281/zenodo.25269648)
 
 ---
 
-## 👋 About me
-
-I'm interested in how **resources, money, rights, and responsibilities move through networks of identities**—and how institutions can remain functional when price alone isn't enough to motivate participation.
-
-My long-term focus is public welfare and local government. I explore how systems allocate resources, distribute authority, establish accountability, and create incentives for cooperation.
-
-I'm less interested in wealth as an end in itself than in the rules that govern how it is created, allocated, and used. I want to understand who can do what, who bears the costs, who is accountable, and what makes participation worthwhile.
-
-## 🔧 How I work
-
-1. **Make flows traceable.** Build ledgers, accounts, transaction histories, and provenance records. A system is difficult to understand or audit if its flows cannot be followed.
-
-2. **Design beyond price alone.** Explore how qualifications, permissions, roles, reputation, and shared decision-making can complement monetary incentives.
-
-3. **Test in a sandbox first.** Build small, runnable systems—such as a Minecraft economic simulation—to make rules executable, observe their behavior, and find problems before considering real-world applications.
-
-4. **Connect models to real public data.** Work with municipal finances, infrastructure, and labor statistics, while making source quality and data limitations explicit.
-
-**Related fields:** Mechanism design · Institutional economics and commons governance · Public finance and asset management · Public accounting · Civic technology
-
----
-
-## 📍 Now · December 2026
-
-- 🏛️ **Japan Municipal Settlement Harvest:** Building a nationwide database of Japanese municipal settlement accounts — all 1,741 municipalities. Layer 1: settlement cards FY2020–FY2024, fully cross-checked. Layer 1.5: the underlying Local Public Finance Survey microdata, FY2020–FY2025, published in Parquet. A contractor-recipient audit layer is in progress.
-- 🐝 **Bee-My-Honey <!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->:** An economic simulation add-on for Minecraft Bedrock. Refactoring toward 0.8.x resumes in the new year.
-- 🎲 **The Begger of Stable:** A lineage browser game spanning AD 1–2000 — cultures, language packs, a technology tree, and nation-level independence routes. v0.5.0.
-- 📖 **Sister and Bread:** Writing a long-form science-fiction novel (prologue + 120 episodes drafted), with a self-running planning-department repository that decomposes the draft into canon, characters, and foreshadowing ledgers.
-- 🌐 **Localization:** Contributing Japanese translations as KOKUTEN on [Weblate](https://weblate.simcompanies.com/stats/), including Sim Companies. Ranked #1 in translation activity across projects.
-
----
-
-## 🚀 Projects
-
-### 🏛️ Civic technology · Public data
-
-| Project | What it does | Status |
-| :--- | :--- | :---: |
-| **[Japan Municipal Settlement Harvest](https://github.com/Melnus/japan-municipal-settlement-harvest)** | Collects, normalizes, and verifies municipal settlement data for all 1,741 Japanese municipalities, tracing public money from the state to its endpoints. Data CC BY 4.0, code MIT. | **Public dataset** |
-| **Hataraki Map** | A labor-economics dashboard for Chiba Prefecture. Uses MapLibre GL JS, manifest-driven JSON, official statistics with source-reliability labels, and an occupation taxonomy distinguishing license-restricted from unlicensed work. | **In progress** |
-
-### 🎮 Institutional sandbox · Minecraft Bedrock add-ons
-
-| Project | What it explores | Status |
-| :--- | :--- | :---: |
-| **[🐝 Bee-My-Honey](https://github.com/Melnus/Bee-My-Honey)** | An anarcho-market economy simulator exploring stocks, foreign exchange, futures, banking, mail-order commerce, labor markets (HRMHRM), loans, quests, and staffing dispatch. Includes identity-based corporate templates, an accounting layer, and a cold wallet that turns keys into story-form passphrases. Public welfare is being designed as a major sink for circulating money. Japanese and English UI. | **<!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->** |
-| **[⛵ Bell-Boats](https://github.com/Melnus/Bell-Boats)** | Base registration and transportation using bell-based identity anchors. | **Released** |
-
-### 🎲 Games
+## 🚀 Other projects
 
 | Project | What it is | Status |
 | :--- | :--- | :---: |
-| **[The Begger of Stable](https://github.com/Melnus/the-begger-of-stable)** | A browser game about raising a lineage from AD 1 to 2000: 19 language packs, a technology tree, district expansion, and independence routes. Playable via GitHub Pages. | **v0.5.0** |
+| **[office2parquet](https://github.com/Melnus/parquet-library)** | A library for the AI era, connecting office files and databases — export spreadsheets and office files to Parquet. Also on npm as `@melnus/office2parquet`. | **v0.3.0** |
+| **[Foliage](https://github.com/Melnus/Foliage)** | An on-device AI that grows with a person from a seven-year-old's cognition — seeing, gathering in the margins, asking, a dictionary that grows, and forgetting. | **v5.0** |
+| **[The Begger of Stable](https://github.com/Melnus/the-begger-of-stable)** | A lineage browser game spanning AD 1–2000: cultures that subdivide over time, 19 language packs, a technology tree, and nation-level independence routes. Playable via GitHub Pages. | **v0.5.0** |
+| **[🐝 Bee-My-Honey](https://github.com/Melnus/Bee-My-Honey)** | An economic simulation add-on for Minecraft Bedrock — markets, banking, labor, and public welfare as a sink for circulating money. Japanese and English UI. | **<!--VERSION:bmh-->v0.7.19<!--/VERSION:bmh-->** |
+| **[⛵ Bell-Boats](https://github.com/Melnus/Bell-Boats)** | Base registration and transportation using bell-based identity anchors. | **Released** |
+| **Hataraki Map** | A labor-economics dashboard for Chiba Prefecture, built on official statistics with source-reliability labels. | **In progress** |
+
+Also: *Sister and Bread*, a long-form science-fiction novel (prologue + 120
+episodes drafted), and Japanese localization as KOKUTEN on
+[Weblate](https://weblate.simcompanies.com/stats/), including Sim Companies.
 
 ---
 
-## 🛠️ Skills
+## 👋 About
 
-### Engineering & analysis
+I'm interested in how **resources, money, rights, and responsibilities move
+through networks of identities** — and how institutions can remain functional
+when price alone isn't enough to motivate participation.
 
-- **Python:** Data analysis, simulation, and Streamlit applications
-- **Web visualization:** MapLibre GL JS, WebGL, and JSON-driven dashboards
-- **Minecraft Bedrock Script API:** Economic systems, markets, and game mechanics
-- **C#** · Unity and tooling
-- **Civic technology:** Public-data processing, administrative analysis, and open-data workflows
+My long-term focus is public welfare and local government: how systems
+allocate resources, distribute authority, establish accountability, and create
+incentives for cooperation. I'm less interested in wealth as an end in itself
+than in the rules that govern how it is created, allocated, and used.
 
-### Creative work & writing
+## 🔧 How I work
 
-- **3D modeling:** Blender, VRM, sound editing, and illustration ([drawing dots!](https://www.pixiv.net/users/23070523))
-- **Conlang & worldbuilding:** Manihoria Common Language, including its writing system, grammar, and custom font
-- **Fiction:** *Sister and Bread*
-- **Localization:** Weblate and Japanese-language game localization
+1. **Make flows traceable.** Ledgers, accounts, and provenance records — a
+   system that cannot be followed cannot be audited.
+2. **Design beyond price alone.** Qualifications, permissions, roles, and
+   reputation can complement monetary incentives.
+3. **Test in a sandbox first.** Small, runnable systems make rules executable
+   before real-world applications.
+4. **Connect models to real public data.** Municipal finances and official
+   statistics, with source quality and limitations made explicit.
 
-### Current learning
-
-- Second-Class Electrician (Japan)
-- Off-grid and distributed energy systems
+**Related fields:** Mechanism design · Institutional economics and commons
+governance · Public finance and asset management · Public accounting · Civic
+technology
 
 ---
 
 ## 📦 3D models & assets
 
-### Platforms
+[Seed Online](https://seed.online/users/100088) ·
+[VRoid Hub](https://hub.vroid.com/users/23070523) ·
+[ニコニ立体](http://3d.nicovideo.jp/u/melnus) ·
+[Reine · VRM Model](https://github.com/Melnus/Reine-VRM-Model) ·
+[Yue · VRM Model](https://github.com/Melnus/Yue-VRM-Model-)
 
-- [Seed Online](https://seed.online/users/100088)
-- [VRoid Hub](https://hub.vroid.com/users/23070523)
-- [ニコニ立体](http://3d.nicovideo.jp/u/melnus)
+## Contact
 
-### Original works
-
-- [Reine · VRM Model](https://github.com/Melnus/Reine-VRM-Model)
-- [Yue · VRM Model](https://github.com/Melnus/Yue-VRM-Model-)
-
----
-
-<!--
-![Visitor Count](https://profile-counter.glitch.me/Melnus/count.svg)
--->
+👉 [Open a discussion or contact me here](https://github.com/SBCM-Alliance/core-theory/issues/1)
